@@ -366,24 +366,6 @@
   border-color: var(--games-surface-border);
 }
 
-:root[data-portal='games'][data-platform='steam'] .games-intro__panel::before,
-:root[data-portal='games']:not([data-platform]) .games-intro__panel::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 28px;
-  background: linear-gradient(90deg, #4c6b22 0%, #5a7d28 100%);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
-  z-index: 1;
-}
-
-:root[data-portal='games'][data-platform='steam'] .games-intro__head,
-:root[data-portal='games']:not([data-platform]) .games-intro__head {
-  padding-top: 1.5rem;
-}
-
 :root[data-portal='games'][data-platform='steam'] .article-content a,
 :root[data-portal='games']:not([data-platform]) .article-content a {
   color: var(--itu-link);
