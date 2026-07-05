@@ -3,53 +3,58 @@
  * Светлая/тёмная — через data-theme на html (как у остальных порталов).
  */
 
+@import url('https://fonts.googleapis.com/css2?family=Motiva+Sans:wght@400;500;700&display=swap');
+
 :root[data-portal='games'] {
-  --games-font-sans: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --games-font-sans: 'Segoe UI', 'Motiva Sans', 'Helvetica Neue', Arial, sans-serif;
   --itu-font-sans: var(--games-font-sans);
   --itu-radius: 4px;
-  --itu-radius-sm: 3px;
+  --itu-radius-sm: 2px;
 }
 
-/* ── Steam (default) ── */
+/* ── Steam (default) — палитра Steam Sale Simulator ── */
 
 :root[data-portal='games'][data-platform='steam'],
 :root[data-portal='games']:not([data-platform]) {
   --games-accent: #66c0f4;
-  --games-accent-hover: #ffffff;
-  --games-accent-secondary: #1a9fff;
+  --games-accent-hover: #8cd4ff;
+  --games-accent-secondary: #2a475e;
   --games-accent-soft: rgba(102, 192, 244, 0.14);
   --games-accent-muted: rgba(102, 192, 244, 0.45);
   --games-panel-bg: linear-gradient(180deg, #2a475e 0%, #1b2838 100%);
   --games-panel-border: rgba(102, 192, 244, 0.22);
-  --games-glow-a: #1a9fff;
+  --games-glow-a: #66c0f4;
   --games-glow-b: #2a475e;
   --games-grid-color: rgba(102, 192, 244, 0.07);
   --games-success: #a4d007;
   --games-loot: #beee11;
+  --games-sale: #4c6b22;
+  --games-card: #16202d;
+  --games-steam-bg: #171a21;
 }
 
 :root[data-portal='games'][data-platform='steam'][data-theme='dark'],
 :root[data-portal='games'][data-platform='steam'].dark,
 :root[data-portal='games']:not([data-platform])[data-theme='dark'],
 :root[data-portal='games']:not([data-platform]).dark {
-  --itu-bg: #1b2838;
-  --itu-bg-elevated: #2a475e;
-  --itu-bg-subtle: #171a21;
+  --itu-bg: #171a21;
+  --itu-bg-elevated: #1b2838;
+  --itu-bg-subtle: #16202d;
   --itu-text: #c7d5e0;
   --itu-text-muted: #8f98a0;
-  --itu-border: #3d5a73;
+  --itu-border: #3d4450;
   --itu-accent: #66c0f4;
   --itu-accent-soft: rgba(102, 192, 244, 0.14);
-  --itu-accent-hover: #ffffff;
+  --itu-accent-hover: #8cd4ff;
   --itu-link: #66c0f4;
-  --itu-link-hover: #ffffff;
-  --itu-nav-bg: linear-gradient(90deg, #171a21 0%, #1b2838 55%, #2a475e 100%);
+  --itu-link-hover: #8cd4ff;
+  --itu-nav-bg: linear-gradient(180deg, #1b2838 0%, #171a21 100%);
   --itu-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
   --games-on-panel-text: #c7d5e0;
-  --games-on-panel-muted: rgba(199, 213, 224, 0.72);
-  --games-surface: rgba(23, 26, 33, 0.65);
-  --games-surface-border: rgba(102, 192, 244, 0.2);
-  --games-title-gradient: linear-gradient(120deg, #ffffff 10%, #66c0f4 55%, #1a9fff 90%);
+  --games-on-panel-muted: rgba(143, 152, 160, 0.92);
+  --games-surface: #16202d;
+  --games-surface-border: #3d4450;
+  --games-title-gradient: linear-gradient(120deg, #ffffff 10%, #66c0f4 55%, #a4d007 90%);
 }
 
 :root[data-portal='games'][data-platform='steam'][data-theme='light'],
@@ -58,7 +63,7 @@
 :root[data-portal='games']:not([data-platform]):not([data-theme]):not(.dark) {
   --itu-bg: #c6d4df;
   --itu-bg-elevated: #ffffff;
-  --itu-bg-subtle: #acb2b8;
+  --itu-bg-subtle: #e3e9ef;
   --itu-text: #1b2838;
   --itu-text-muted: #556772;
   --itu-border: #8ba0b2;
@@ -67,15 +72,15 @@
   --itu-accent-hover: #0066cc;
   --itu-link: #0066cc;
   --itu-link-hover: #004080;
-  --itu-nav-bg: linear-gradient(90deg, #171a21 0%, #1b2838 40%, #2a475e 100%);
+  --itu-nav-bg: linear-gradient(180deg, #1b2838 0%, #171a21 100%);
   --itu-shadow: 0 4px 16px rgba(27, 40, 56, 0.15);
   --games-panel-bg: linear-gradient(180deg, #ffffff 0%, #e3e9ef 100%);
   --games-panel-border: rgba(26, 159, 255, 0.25);
   --games-on-panel-text: #1b2838;
   --games-on-panel-muted: rgba(27, 40, 56, 0.65);
-  --games-surface: rgba(255, 255, 255, 0.85);
+  --games-surface: rgba(255, 255, 255, 0.92);
   --games-surface-border: rgba(26, 159, 255, 0.22);
-  --games-title-gradient: linear-gradient(120deg, #1b2838 10%, #1a9fff 55%, #0066cc 90%);
+  --games-title-gradient: linear-gradient(120deg, #1b2838 10%, #1a9fff 55%, #4c6b22 90%);
 }
 
 /* ── Xbox ── */
@@ -269,7 +274,16 @@
 
 /* Games portal: фон и навигация */
 
-:root[data-portal='games'] body {
+:root[data-portal='games'][data-platform='steam'] body,
+:root[data-portal='games']:not([data-platform]) body {
+  background:
+    radial-gradient(ellipse 100% 50% at 50% 0%, rgba(102, 192, 244, 0.12), transparent 55%),
+    var(--itu-bg);
+}
+
+:root[data-portal='games'][data-platform='xbox'] body,
+:root[data-portal='games'][data-platform='playstation'] body,
+:root[data-portal='games'][data-platform='nintendo'] body {
   background:
     radial-gradient(ellipse 100% 60% at 50% 0%, color-mix(in srgb, var(--games-accent) 8%, transparent), transparent 55%),
     var(--itu-bg);
@@ -331,6 +345,68 @@
 :root[data-portal='games'] .portal-card:hover {
   border-color: var(--games-accent);
   box-shadow: var(--itu-shadow);
+}
+
+/* Steam: карточки, кнопки и полоска распродажи */
+
+:root[data-portal='games'][data-platform='steam'] .portal-card,
+:root[data-portal='games']:not([data-platform]) .portal-card {
+  background: var(--games-surface, var(--itu-bg-elevated));
+  border-color: var(--games-surface-border, var(--itu-border));
+}
+
+:root[data-portal='games'][data-platform='steam'] .portal-card:hover,
+:root[data-portal='games']:not([data-platform]) .portal-card:hover {
+  border-color: var(--games-accent);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+:root[data-portal='games'][data-platform='steam'] .games-intro__panel,
+:root[data-portal='games']:not([data-platform]) .games-intro__panel {
+  border-color: var(--games-surface-border);
+}
+
+:root[data-portal='games'][data-platform='steam'] .games-intro__panel::before,
+:root[data-portal='games']:not([data-platform]) .games-intro__panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background: linear-gradient(90deg, #4c6b22 0%, #5a7d28 100%);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+:root[data-portal='games'][data-platform='steam'] .games-intro__head,
+:root[data-portal='games']:not([data-platform]) .games-intro__head {
+  padding-top: 1.5rem;
+}
+
+:root[data-portal='games'][data-platform='steam'] .article-content a,
+:root[data-portal='games']:not([data-platform]) .article-content a {
+  color: var(--itu-link);
+}
+
+:root[data-portal='games'][data-platform='steam'] .article-content .callout,
+:root[data-portal='games']:not([data-platform]) .article-content .callout {
+  background: var(--games-surface);
+  border-color: var(--games-surface-border);
+}
+
+:root[data-portal='games'][data-platform='steam'] .btn-primary,
+:root[data-portal='games']:not([data-platform]) .btn-primary,
+:root[data-portal='games'][data-platform='steam'] .portal-card__link,
+:root[data-portal='games']:not([data-platform]) .portal-card__link {
+  background: linear-gradient(180deg, #75b022 0%, #588a1b 100%);
+  border-color: transparent;
+  color: #fff;
+}
+
+:root[data-portal='games'][data-platform='steam'] .btn-primary:hover,
+:root[data-portal='games']:not([data-platform]) .btn-primary:hover {
+  filter: brightness(1.1);
 }
 
 /* Переключатель платформ */
