@@ -151,7 +151,7 @@ import DocCardList from '@theme/DocCardList';
 
 ---
 
-### Шесть жанров — мини-игры
+### Шесть жанров
 
 Перед Unity или Unreal полезно **пощупать жанр** — аркада, платформер, головоломка, пошаговая стратегия, RPG, roguelike. Ниже — оригинальные учебные игрушки с вкладками (подробнее в [классификации жанров](/encyclopedia/1-basics/1-18-kompyuternye-igry/2)).
 
@@ -159,7 +159,7 @@ import DocCardList from '@theme/DocCardList';
 
 ---
 
-## Unity C# — быстрые скрипты
+## Unity C#
 
 Если нужны **готовые MonoBehaviour с разбором строк**, а не только пошаговая глава в редакторе:
 
@@ -169,7 +169,7 @@ import DocCardList from '@theme/DocCardList';
 
 ---
 
-## Python и Pygame — быстрый старт
+## Python и Pygame
 
 Если нужен **код на Python без Unity**, а не редактор движка:
 
