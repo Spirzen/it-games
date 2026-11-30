@@ -1,6 +1,6 @@
 ---
 title: Игры — о портале
-description: Игровая индустрия, game studies и разработка игр — материалы, интерактивы и практикумы энциклопедии Вселенная IT.
+description: Игровая индустрия, game studies и разработка игр — материалы, интерактивы и практикумы энциклопедии Spirzen.
 sidebar_label: О портале
 related:
   - title: "Игровая индустрия — о разделе"
@@ -49,7 +49,7 @@ import DocCardList from '@theme/DocCardList';
 
 ---
 
-## В экосистеме IT Universe
+## В экосистеме Spirzen
 
 - [Компьютерные игры](https://spirzen.ru/encyclopedia/1-basics/1-18-kompyuternye-igry/intro) — жанры, платформы, культура
 - [Видеоигры — отраслевой контекст](https://spirzen.ru/context/video-games/intro) — netcode, античит, продакшен

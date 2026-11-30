@@ -1,4 +1,4 @@
-# games.spirzen.ru — игры «Вселенная IT»
+# games.spirzen.ru — игры «Spirzen»
 
 Astro-портал (заготовка). Один repo = один домен (GitHub Pages).
 

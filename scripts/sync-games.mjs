@@ -51,7 +51,7 @@ if (introBackup) {
     introPathAfter,
     `---
 title: Игры — о портале
-description: Игровая индустрия, game studies и разработка игр — материалы, интерактивы и практикумы энциклопедии Вселенная IT.
+description: Игровая индустрия, game studies и разработка игр — материалы, интерактивы и практикумы энциклопедии Spirzen.
 sidebar_label: О портале
 ---
 

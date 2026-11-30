@@ -26,7 +26,7 @@ const {brandLabel, brandHref, navItems, showPlatformPicker = false} = Astro.prop
     />
     <span>{brandLabel}</span>
   </a>
-  <nav class="ecosystem-nav__links" aria-label="Экосистема Вселенная IT">
+  <nav class="ecosystem-nav__links" aria-label="Экосистема Spirzen">
     {
       navItems.map((item) => (
         <a
@@ -41,6 +41,8 @@ const {brandLabel, brandHref, navItems, showPlatformPicker = false} = Astro.prop
   </nav>
   <div class="ecosystem-nav__actions">
     {showPlatformPicker ? <PlatformThemePicker /> : null}
+    <a class="ecosystem-nav__universe" href="https://it-un.ru">Вселенная ИТ</a>
+
     <ThemeToggle />
   </div>
 </header>
